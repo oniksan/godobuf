@@ -634,3 +634,4 @@ https://github.com/kittenseater/godobuf-gen-v3
 - Added support for Godot 4
 - Fixed bug with return type in add method for map
 
+[![Сделано в OpenIDE Pro](https://openide.ru/brand/badges/openide-pro-badge-project.svg)](https://openide.ru/)
